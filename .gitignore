@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Environment and credentials
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Build and temporary files
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+*.log
+*.tmp
+tmp/
+temp/
+test-results/
+playwright-report/
+.DS_Store
+
+# Database files, dumps, and generated test data
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.dump
+*.dump.gz
+*.sql.gz
+*.bak
+*.backup
+test-data/
+generated-test-data/
